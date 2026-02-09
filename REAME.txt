@@ -1,0 +1,31 @@
+PROJECT NAME: Dog and Puppy Java Program
+
+DESCRIPTION:
+
+This Java program demonstrates inheritance, method overriding, and dynamic binding.
+
+The Dog class has a method bark() that prints "Dog makes a sound - barking".
+
+The Puppy subclass overrides the bark() method to print "Puppy barks".
+
+The program shows dynamic binding by creating a Puppy object but referencing it as a Dog.
+
+FILES:
+
+Dog.java
+
+HOW TO RUN:
+
+Open the project in jGRASP (or any Java IDE).
+
+Compile: javac Dog.java
+
+Run: java Main
+
+Note: If the Main class is public, the file should be renamed Main.java. Otherwise, keep Main as non-public in Dog.java.
+
+OUTPUT:
+
+Puppy barks
+
+
